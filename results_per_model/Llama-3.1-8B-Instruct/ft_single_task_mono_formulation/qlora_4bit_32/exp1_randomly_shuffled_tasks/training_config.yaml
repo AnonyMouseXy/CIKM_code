@@ -1,0 +1,31 @@
+training_name: qlora_4bit_12
+model_path: /lustre/fsmisc/dataset/HuggingFace_Models/meta-llama/Llama-3.1-8B-Instruct
+first_dir: results_per_model/Llama-3.1-8B-Instruct/ft_single_task_mono_formulation/qlora_4bit_12/exp1_randomly_shuffled_tasks
+
+dataset: ../../datasets/task_by_task/single_task_mono_formulation
+max_seq_length: 753
+
+quantization: 4bit
+
+peft_method: Lora
+lora_config: 
+  lora_alpha: 16
+  lora_dropout: 0.1
+  r: 32
+  task_type: CAUSAL_LM
+
+training_arguments:
+  num_train_epochs: 10
+  per_device_train_batch_size: 8
+  gradient_accumulation_steps: 4
+  learning_rate: 0.0005
+  logging_strategy: steps
+  save_steps: 1252 # epoch
+  eval_strategy: epoch
+
+sampling:
+  sampling_method: randomly_shuffled
+  #method_eval: equally_shuffled
+  upsampling_train:
+    C1: 5
+  

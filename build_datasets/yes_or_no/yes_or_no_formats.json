@@ -1,0 +1,28 @@
+[
+    {
+        "name":"simple", 
+        "input": "{background} {given_info} {question} Answer the question by yes or no.",
+        "output": "{answer}", 
+    }, 
+    {
+        "name": "simple2",
+        "input": "{background} {given_info} {question} Answer the question by \"Yes.\" or \"No.\".",
+        "output": "{answer}",
+        "replace_yes": "Yes.", 
+        "replace_no": "No."
+    }, 
+    {
+        "name": "simple3",
+        "input": "{background} {given_info} {question} Answer the question only by \"Yes.\" or \"No.\".",
+        "output": "{answer}",
+        "replace_yes": "Yes.", 
+        "replace_no": "No."
+    }, 
+    {
+        "name": "simple4",
+        "input": "{background} {given_info} {question} Answer the question by \"Yes.\" or \"No.\", and nothing else.",
+        "output": "{answer}",
+        "replace_yes": "Yes.", 
+        "replace_no": "No."
+    }
+]

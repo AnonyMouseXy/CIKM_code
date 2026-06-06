@@ -1,0 +1,5 @@
+2025-04-07 17:43:03 - INFO - Using device: cuda
+2025-04-07 17:44:53 - INFO - Loaded dataset, rows: 7126
+2025-04-07 17:44:55 - INFO - Loaded dataset, rows: 40
+2025-04-07 17:44:55 - INFO - Datasets prepared
+2025-04-07 17:45:07 - INFO - Trainer initialized. Starting training...

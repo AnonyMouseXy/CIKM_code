@@ -1,0 +1,26 @@
+Running lm-eval on Llama-3.2-1B-Instruct
+INFO 08-22 11:24:56 __init__.py:183] Automatically detected platform cuda.
+hf (pretrained=/lustre/fsmisc/dataset/HuggingFace_Models/meta-llama/Llama-3.2-1B-Instruct), gen_kwargs: (None), limit: None, num_fewshot: None, batch_size: 256
+|   Tasks   |Version|     Filter     |n-shot|  Metric   |   |Value |   |Stderr|
+|-----------|------:|----------------|-----:|-----------|---|-----:|---|-----:|
+|gsm8k_llama|      3|flexible_extract|     8|exact_match|↑  |0.0614|±  |0.0066|
+|           |       |strict_match    |     8|exact_match|↑  |0.0516|±  |0.0061|
+
+INFO 08-22 11:30:24 __init__.py:183] Automatically detected platform cuda.
+hf (pretrained=/lustre/fsmisc/dataset/HuggingFace_Models/meta-llama/Llama-3.2-1B-Instruct,peft=Llama-3.2-1B-Instruct/ft_yes_or_no_simple2/qlora_12/exp1/2025-04-29_11-19-58/model), gen_kwargs: (None), limit: None, num_fewshot: None, batch_size: 256
+|   Tasks   |Version|     Filter     |n-shot|  Metric   |   |Value |   |Stderr|
+|-----------|------:|----------------|-----:|-----------|---|-----:|---|-----:|
+|gsm8k_llama|      3|flexible_extract|     8|exact_match|↑  |0.0227|±  |0.0041|
+|           |       |strict_match    |     8|exact_match|↑  |0.0167|±  |0.0035|
+
+INFO 08-22 11:42:24 __init__.py:183] Automatically detected platform cuda.
+hf (pretrained=/lustre/fsmisc/dataset/HuggingFace_Models/meta-llama/Llama-3.2-1B-Instruct,peft=Llama-3.2-1B-Instruct/ft_CoT_steps_v2/qlora_12/exp1/2025-04-28_14-41-25/model), gen_kwargs: (None), limit: None, num_fewshot: None, batch_size: 256
+|   Tasks   |Version|     Filter     |n-shot|  Metric   |   |Value |   |Stderr|
+|-----------|------:|----------------|-----:|-----------|---|-----:|---|-----:|
+|gsm8k_llama|      3|flexible_extract|     8|exact_match|↑  |0.0197|±  |0.0038|
+|           |       |strict_match    |     8|exact_match|↑  |0.0083|±  |0.0025|
+
+Running lm-eval on Llama-3.2-3B-Instruct
+INFO 08-22 11:54:56 __init__.py:183] Automatically detected platform cuda.
+INFO 08-22 11:58:51 __init__.py:183] Automatically detected platform cuda.
+INFO 08-22 12:02:37 __init__.py:183] Automatically detected platform cuda.

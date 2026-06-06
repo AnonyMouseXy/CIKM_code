@@ -1,0 +1,14 @@
+{"file": "../../results_per_model/Llama-3.1-8B-Instruct/ft_CoT_steps_v0/qlora_4bit_12/exp1/2025-03-03_16-20-28/evaluation/checkpoint-1780/test_yes_or_no_simple2.json", "accuracy": 0.1, "notananswer": 17}
+{"file": "../../results_per_model/Llama-3.1-8B-Instruct/ft_CoT_steps_v0/qlora_4bit_12/exp1/2025-03-03_16-20-28/evaluation/checkpoint-2670/test_yes_or_no_simple2.json", "accuracy": 0.1, "notananswer": 17}
+{"file": "../../results_per_model/Llama-3.1-8B-Instruct/ft_CoT_steps_v0/qlora_4bit_12/exp1/2025-03-03_16-20-28/evaluation/checkpoint-3560/test_yes_or_no_simple2.json", "accuracy": 0.25, "notananswer": 13}
+{"file": "../../results_per_model/Llama-3.1-8B-Instruct/ft_CoT_steps_v0/qlora_4bit_12/exp1/2025-03-03_16-20-28/evaluation/checkpoint-4450/test_yes_or_no_simple2.json", "accuracy": 0.2, "notananswer": 15}
+{"file": "../../results_per_model/Llama-3.1-8B-Instruct/ft_CoT_steps_v0/qlora_4bit_12/exp1/2025-03-03_16-20-28/evaluation/checkpoint-5340/test_yes_or_no_simple2.json", "accuracy": 0.25, "notananswer": 11}
+{"file": "../../results_per_model/Llama-3.1-8B-Instruct/ft_CoT_steps_v0/qlora_4bit_12/exp1/2025-03-03_16-20-28/evaluation/checkpoint-6230/test_yes_or_no_simple2.json", "accuracy": 0.25, "notananswer": 9}
+{"file": "../../results_per_model/Llama-3.1-8B-Instruct/ft_CoT_steps_v0/qlora_4bit_12/exp1/2025-03-03_16-20-28/evaluation/checkpoint-7120/test_yes_or_no_simple2.json", "accuracy": 0.3, "notananswer": 9}
+{"file": "../../results_per_model/Llama-3.1-8B-Instruct/ft_CoT_steps_v0/qlora_4bit_12/exp1/2025-03-03_16-20-28/evaluation/checkpoint-8010/test_yes_or_no_simple2.json", "accuracy": 0.55, "notananswer": 3}
+{"file": "../../results_per_model/Llama-3.1-8B-Instruct/ft_CoT_steps_v0/qlora_4bit_12/exp1/2025-03-03_16-20-28/evaluation/checkpoint-8900/test_yes_or_no_simple2.json", "accuracy": 0.5, "notananswer": 2}
+{"file": "../../results_per_model/Llama-3.1-8B-Instruct/ft_CoT_steps_v0/qlora_4bit_12/exp1/2025-03-03_16-20-28/evaluation/checkpoint-890/test_yes_or_no_simple2.json", "accuracy": 0.1, "notananswer": 17}
+{"file": "../../results_per_model/Llama-3.1-8B-Instruct/ft_CoT_steps_v0/qlora_4bit_12/exp1/2025-03-03_16-20-28/evaluation/checkpoint-8910/test_yes_or_no_simple2.json", "accuracy": 0.5, "notananswer": 2}
+{"file": "../../results_per_model/Llama-3.1-8B-Instruct/ft_CoT_steps_v0/qlora_4bit_12/exp1/2025-03-03_16-20-28/evaluation/model/test_yes_or_no_simple2.json", "accuracy": 0.44, "notananswer": 18}
+{"file": "../../results_per_model/Llama-3.1-8B-Instruct/ft_CoT_steps_v0/qlora_4bit_12/exp1/2025-03-03_16-20-28/evaluation/model/train_yes_or_no_simple2.json", "accuracy": 0.21, "notananswer": 49}
+{"file": "../../results_per_model/Llama-3.1-8B-Instruct/ft_CoT_steps_v0/qlora_4bit_12/exp1/2025-03-03_16-20-28/evaluation/model/validation_yes_or_no_simple2.json", "accuracy": 0.39, "notananswer": 21}

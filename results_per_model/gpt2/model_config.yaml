@@ -1,0 +1,10 @@
+maxlendataset: 
+  yes_or_no:
+    simple: 307
+    simple2: 314
+maxbatchsize:
+  jz: 
+    4bit:
+      314: 
+lr: 
+  23: 

@@ -1,0 +1,8 @@
+2025-02-19 21:09:18 - INFO - Using device: cuda
+2025-02-19 21:09:26 - INFO - Loaded dataset, rows: 7437
+2025-02-19 21:09:27 - INFO - Loaded dataset, rows: 40
+2025-02-19 21:09:27 - INFO - Datasets prepared
+2025-02-19 21:09:28 - INFO - Trainer initialized. Starting training...
+2025-02-19 21:09:34 - INFO - Training completed successfully
+2025-02-19 21:09:34 - INFO - Model saved to ../results_per_model/Llama-3.1-8B-Instruct/ft_qlora_4bit_32/exp1/2025-02-19_21-09-18
+2025-02-19 21:09:34 - INFO - [{'eval_loss': 2.636826753616333, 'eval_runtime': 1.9005, 'eval_samples_per_second': 21.047, 'eval_steps_per_second': 2.631, 'epoch': 0.002150537634408602, 'step': 2}, {'train_runtime': 4.8908, 'train_samples_per_second': 3.271, 'train_steps_per_second': 0.409, 'total_flos': 242518547496960.0, 'train_loss': 4.5944976806640625, 'epoch': 0.002150537634408602, 'step': 2}]

@@ -1,0 +1,53 @@
+[
+{
+    "name": "v0",
+    "input": "{background} {given_info} {question}", 
+    "output": "Let's answer step by step. First let's identify the variables. {step0}. According to these variables, the graph is {step1}. Then let's classify the query: it is a {query_type}.  Now, let's formulate the problem in its symbolic form: {step2}. The data available is: {step3}. Let's derive the estimand using causal inference. {step4}.\n Solve the estimand by plugging in the relevant data above {step5}. So finally, we can conclude that {answer}", 
+    "system_prompt": "You are an expert in causality."
+},
+{
+    "name": "steps_v0",
+    "input": "{background} {given_info} {question}", 
+    "output": "Let's answer step by step.\n Step 0: let's identify the variables. {step0}. Step 1: let's identify the underlying causal graph. The graph is {step1}. Step 2: let's classify the query. It is a {query_type}.  Step 3: let's formulate the problem in its symbolic form: {step2}. Step 4: let's identify the available data. The data available is: {step3}. Step 5: Let's derive the estimand using causal inference. {step4}.\n Step 6: let's solve the estimand by plugging in the relevant data above {step5}. Step 7: we can conclude that {answer}",
+    "system_prompt": "You are an expert in causality.", 
+    "rate": "typos dans le texte"
+},
+{
+    "name": "steps_v1",
+    "input": "{background} {given_info} {question}", 
+    "output": "Let's answer step by step.\n Step 0: let's identify the variables. {step0} Step 1: let's identify the underlying causal graph. The graph is {step1}. Step 2: let's classify the query. It is a {query_type}.  Step 3: let's formulate the problem in its symbolic form: {step2}. Step 4: let's identify the available data. The data available is: {step3}. Step 5: Let's derive the estimand using causal inference. {step4}.\n Step 6: let's solve the estimand by plugging in the relevant data above {step5}. Step 7: we can conclude that {answer}",
+    "system_prompt": "You are an expert in causality. Please answer the given question by yes or no, and explain your reasoning.",
+    "change_query": "yes", 
+    "rate": "echange de variables step 3 et step 4"
+}, 
+{
+    "name": "steps_v2",
+    "input": "{background} {given_info} {question}", 
+    "output": "Let's answer step by step.\n Step 0: let's identify the variables. {step0}\n Step 1: let's identify the underlying causal graph. The graph is {step1}.\n Step 2: let's classify the query. It is {query_type}.\n Step 3: let's formulate the problem in its symbolic form: {step2}.\n Step 4: let's identify the available data. The data available is:\n {step4}.\n Step 5: Let's derive the estimand using causal inference \n{step2}={step3}.\n Step 6: let's solve the estimand by plugging in the relevant data above: {step5}.\n Step 7: we have {end} so we can conclude that the answer is {answer}.",
+    "system_prompt": "You are an expert in causality. Please answer the given question by yes or no, and explain your reasoning.",
+    "change_query": "yes"
+},
+{
+    "name": "steps_v2_no_end",
+    "input": "{background} {given_info} {question}", 
+    "output": "Let's answer step by step.\n Step 0: let's identify the variables. {step0}\n Step 1: let's identify the underlying causal graph. The graph is {step1}.\n Step 2: let's classify the query. It is {query_type}.\n Step 3: let's formulate the problem in its symbolic form: {step2}.\n Step 4: let's identify the available data. The data available is:\n {step4}.\n Step 5: Let's derive the estimand using causal inference \n{step2}={step3}.\n Step 6: let's solve the estimand by plugging in the relevant data above: {step5}.\n Step 7: we can conclude that the answer is {answer}.",
+    "system_prompt": "You are an expert in causality. Please answer the given question by yes or no, and explain your reasoning.",
+    "change_query": "yes"
+},
+{
+    "name": "steps_v3",
+    "input": "{background} {given_info} {question}. Describe your reasoning steps and conclude by \"Yes.\" or \"No.\".",     
+    "output": "Let's answer step by step.\n Step 0: let's identify the variables. {step0}\n Step 1: let's identify the underlying causal graph. The graph is {step1}.\n Step 2: let's classify the query. It is {query_type}.\n Step 3: let's formulate the problem in its symbolic form: {step2}.\n Step 4: let's identify the available data. The data available is:\n {step4}.\n Step 5: Let's derive the estimand using causal inference \n{step2}={step3}.\n Step 6: let's solve the estimand by plugging in the relevant data above: {step5}.\n Step 7: we have {end} so we can conclude that the answer is {answer}.",
+    "system_prompt": "You are an expert in causality. Please answer the given question by yes or no, and explain your reasoning.",
+    "change_query": "yes", 
+    "change_answer": "Yes."
+}, 
+{
+    "name": "steps_v4",
+    "input": "Considering the background story, the given informations and the question, please answer the question by yes or no.\n Background: {background}\n Given information: {given_info}\n Question: {question}.\n",     
+    "output": "Let's answer step by step.\n Step 0: let's identify the variables. {step0}\n Step 1: let's identify the underlying causal graph. The graph is {step1}.\n Step 2: let's classify the query. It is {query_type}.\n Step 3: let's formulate the problem in its symbolic form: {step2}.\n Step 4: let's identify the available data. The data available is:\n {step4}.\n Step 5: Let's derive the estimand using causal inference \n{step2}={step3}.\n Step 6: let's solve the estimand by plugging in the relevant data above: {step5}.\n Step 7: we have {end} so we can conclude that the answer is {answer}.",
+    "system_prompt": "You are an expert in causality.",
+    "change_query": "yes", 
+    "change_answer": "no"
+}
+]

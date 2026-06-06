@@ -1,0 +1,7 @@
+model_name: meta-llama/Llama-3.1-8B
+quantized: False
+qlora:
+  lr: 3e-4
+  loraalpha: 0.05
+maxseqlength:
+  yes_or_no_simple2: 336

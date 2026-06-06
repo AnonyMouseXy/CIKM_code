@@ -1,0 +1,353 @@
+Loading pytorch-gpu/py3/2.6.0
+  Loading requirement: gcc/11.3.1 cuda/12.4.1 nccl/2.21.5-1-cuda
+    cudnn/9.2.0.82-cuda openmpi/4.1.5-cuda intel-oneapi-mkl/2024.1
+    magma/2.8.0-cuda sox/14.4.2 hdf5/1.12.0-mpi-cuda libjpeg-turbo/2.1.3
+    ffmpeg/6.1.1 openjdk/11.0.2
+`low_cpu_mem_usage` was None, now default to True since model is quantized.
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:34<01:43, 34.39s/it]Loading checkpoint shards:  50%|█████     | 2/4 [01:08<01:08, 34.02s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [01:40<00:33, 33.03s/it]Loading checkpoint shards: 100%|██████████| 4/4 [01:48<00:00, 23.33s/it]Loading checkpoint shards: 100%|██████████| 4/4 [01:48<00:00, 27.12s/it]
+generating for ../results_per_model/Llama-3.1-8B-Instruct/datasets_formatted/yes_or_no/simple2/validation_yes_or_no_simple2.json
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 931 entries, 0 to 930
+Data columns (total 8 columns):
+ #   Column                     Non-Null Count  Dtype 
+---  ------                     --------------  ----- 
+ 0   input                      931 non-null    object
+ 1   output                     931 non-null    object
+ 2   source_id                  931 non-null    int64 
+ 3   system_prompt              931 non-null    object
+ 4   formatted_question         931 non-null    object
+ 5   input_ids                  931 non-null    object
+ 6   groundtruth_output_tokens  931 non-null    object
+ 7   groundtruth_len            931 non-null    int64 
+dtypes: int64(2), object(6)
+memory usage: 58.3+ KB
+None
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+From v4.47 onwards, when a model cache is to be returned, `generate` will return a `Cache` instance instead by default (as opposed to the legacy tuple of tuples format). If you want to keep returning the legacy format, please set `return_legacy_cache=True`.
+batch was generated in 2.0105955600738525
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.399895191192627
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.1027781963348389
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.223602056503296
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4010956287384033
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4006175994873047
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.1971874237060547
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.1494414806365967
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.3820178508758545
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4028711318969727
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.1995947360992432
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 0.9554896354675293
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4589860439300537
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2659506797790527
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 0.8893475532531738
+generating for ../results_per_model/Llama-3.1-8B-Instruct/datasets_formatted/yes_or_no/simple2/test_yes_or_no_simple2.json
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 929 entries, 0 to 928
+Data columns (total 8 columns):
+ #   Column                     Non-Null Count  Dtype 
+---  ------                     --------------  ----- 
+ 0   input                      929 non-null    object
+ 1   output                     929 non-null    object
+ 2   source_id                  929 non-null    int64 
+ 3   system_prompt              929 non-null    object
+ 4   formatted_question         929 non-null    object
+ 5   input_ids                  929 non-null    object
+ 6   groundtruth_output_tokens  929 non-null    object
+ 7   groundtruth_len            929 non-null    int64 
+dtypes: int64(2), object(6)
+memory usage: 58.2+ KB
+None
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.3578832149505615
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.369873046875
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.1144630908966064
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2500674724578857
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4580395221710205
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4579753875732422
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2274346351623535
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.1761424541473389
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4404759407043457
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4590389728546143
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2257680892944336
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 0.9721698760986328
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2741658687591553
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2686944007873535
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 0.8625607490539551
+generating for ../results_per_model/Llama-3.1-8B-Instruct/datasets_formatted/yes_or_no/simple2/train_yes_or_no_simple2.json
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 7437 entries, 0 to 7436
+Data columns (total 8 columns):
+ #   Column                     Non-Null Count  Dtype 
+---  ------                     --------------  ----- 
+ 0   input                      7437 non-null   object
+ 1   output                     7437 non-null   object
+ 2   source_id                  7437 non-null   int64 
+ 3   system_prompt              7437 non-null   object
+ 4   formatted_question         7437 non-null   object
+ 5   input_ids                  7437 non-null   object
+ 6   groundtruth_output_tokens  7437 non-null   object
+ 7   groundtruth_len            7437 non-null   int64 
+dtypes: int64(2), object(6)
+memory usage: 464.9+ KB
+None
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2236430644989014
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4520330429077148
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.452256679534912
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.429955244064331
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.224897861480713
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4526185989379883
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4304771423339844
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.3054099082946777
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.1818974018096924
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4850413799285889
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4426686763763428
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2104487419128418
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.1812644004821777
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4835536479949951
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4564285278320312
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.1167924404144287
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.1959571838378906
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2803857326507568
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4676356315612793
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2261135578155518
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.1194705963134766
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.251974105834961
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.438307285308838
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2276146411895752
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.116180419921875
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.247258186340332
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4569222927093506
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4565134048461914
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2216143608093262
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.1195416450500488
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2514426708221436
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4563519954681396
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.252096176147461
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.0976552963256836
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.1736946105957031
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2519302368164062
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4556970596313477
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2487611770629883
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.1323087215423584
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2502686977386475
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.452523946762085
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2474896907806396
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.097022533416748
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.244325876235962
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4411652088165283
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4398562908172607
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.194636344909668
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.1944670677185059
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4692628383636475
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4686691761016846
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.231891393661499
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.1502904891967773
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2532248497009277
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.43902587890625
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2268903255462646
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.119020938873291
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2907829284667969
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.461744785308838
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4558484554290771
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.0969476699829102
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.251328468322754
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4298427104949951
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4556896686553955
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.1288447380065918
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.1724097728729248
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4563593864440918
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4563202857971191
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2501623630523682
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.131504774093628
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.250807523727417
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4544463157653809
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2465837001800537
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.114633321762085
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2433159351348877
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4411535263061523
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4414231777191162
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.104161262512207
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 0.982306718826294
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 0.9954304695129395
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 0.9740493297576904
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 0.9744036197662354
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 0.9717488288879395
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 0.9242711067199707
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 0.9733231067657471
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 0.9823064804077148
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 0.9744760990142822
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 0.9824163913726807
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 0.9404034614562988
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 0.9748134613037109
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 0.957836389541626
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2643630504608154
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2752275466918945
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2752673625946045
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2672131061553955
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4608783721923828
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.463102102279663
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4619536399841309
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.1943323612213135
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4417502880096436
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4410576820373535
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4610729217529297
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2748212814331055
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2674980163574219
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4626541137695312
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4619369506835938
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4422121047973633
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4614863395690918
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4602432250976562
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4441511631011963
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4414219856262207
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4604039192199707
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4411792755126953
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2677268981933594
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2644991874694824
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.2761504650115967
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 1.4417648315429688
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+batch was generated in 0.6451332569122314

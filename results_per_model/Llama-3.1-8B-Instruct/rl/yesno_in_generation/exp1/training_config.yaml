@@ -1,0 +1,29 @@
+
+model_path: /lustre/fsmisc/dataset/HuggingFace_Models/meta-llama/Llama-3.1-8B-Instruct
+first_dir: results_per_model/Llama-3.1-8B-Instruct/rl/yesno_in_generation/exp1
+
+dataset: ../../datasets/rl/yesno_in_generation
+
+quantization: None
+
+peft_method: Lora
+lora_config: 
+  lora_alpha: 16
+  lora_dropout: 0.1
+  r: 12
+  task_type: CAUSAL_LM
+
+grpo_config:
+  # Training arguments
+  per_device_train_batch_size: 8
+  gradient_accumulation_steps: 1
+  learning_rate: 1e-5
+  # Dataset dependent arguments
+  max_prompt_length: 336 # depends on the dataset
+  max_completion_length: 522 # depends on the dataset
+  # Generation arguments 
+  num_generations: 1
+  temperature: 0.001
+  top_k: 50
+  
+

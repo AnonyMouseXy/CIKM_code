@@ -1,0 +1,26 @@
+training_name: qlora_4bit_32
+model_path: /lustre/fsmisc/dataset/HuggingFace_Models/meta-llama/Llama-3.1-8B-Instruct
+first_dir: results_per_model/Llama-3.1-8B-Instruct/ft_CoT_steps_v1/qlora_4bit_12/exp1
+
+dataset: ../datasets/CoT/steps_v1
+max_seq_length: 820
+
+quantization: 4bit
+
+peft_method: Lora
+lora_config: 
+  lora_alpha: 16
+  lora_dropout: 0.1
+  r: 12
+  task_type: CAUSAL_LM
+
+training_arguments:
+  num_train_epochs: 20
+  per_device_train_batch_size: 4
+  gradient_accumulation_steps: 2
+  learning_rate: 0.0005
+  logging_strategy: steps
+  save_steps: 890 #demi epoch
+  eval_strategy: epoch
+
+
